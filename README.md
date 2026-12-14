@@ -8,7 +8,8 @@ Wired an OP27G as an inverting amplifier and a two-input summing amplifier on ±
 Lab partner: Lesley Osorio
 
 ## Report
-- 📄 [Full report (PDF)](Guerrero_ECE263_Lab9_Op_Amps_on_the_Bench.pdf)
+- [Full report (PDF)](Guerrero_ECE263_Lab9_Op_Amps_on_the_Bench.pdf)
+- Revised December 2026; corrections are listed in the report’s Revision Notes.
 
 ## Figures
 
